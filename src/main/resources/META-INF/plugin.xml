@@ -1,0 +1,20 @@
+<idea-plugin>
+    <id>com.turret.DMBSIconsReplacer</id>
+
+    <name>DMBSIconsReplacer</name>
+
+    <vendor url="http://Turret">Turret</vendor>
+
+    <description>DBMS Icons Replacer For All JetBrains IDEs. Replaces All "Providers" Icons</description>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+    </extensions>
+
+    <application-components>
+        <component>
+            <implementation-class>DBMSIconsReplacer</implementation-class>
+        </component>
+    </application-components>
+</idea-plugin>
